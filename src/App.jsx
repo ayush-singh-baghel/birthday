@@ -7,7 +7,7 @@ import LovePoem from './components/LovePoem';
 import FloatingElements from './components/FloatingElements';
 import Surprise from './components/Surprise';
 import FloatingCelebration from './components/FloatingCelebration';
-import LoveLetterPopup from './components/LoveLetterPopUp';
+import LoveLetterPopup from './components/LoveLetterPopup';
 import VoiceMessage from './components/VoiceMessage';
 import GiftBox from './components/GiftBox';
 import PhotoSlideshow from './components/PhotoSlideShow';
